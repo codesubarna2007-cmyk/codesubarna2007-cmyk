@@ -3,7 +3,19 @@
     <img src="https://github.com/Inferno-Dev-69/Inferno-Dev-69/blob/main/grid-snake.svg" alt="snake" />
   </a>
 </div>
-<h1 align="center">Hi 👋, I'm Subarna De</h1>
+<div align="center">
+
+<img 
+src="https://readme-typing-svg.demolab.com?font=Audiowide&size=38&duration=2500&pause=1000&color=00FFB7&background=00000000&center=true&vCenter=true&width=900&height=100&lines=WELCOME+TO+MY+PROFILE;I'M+SUBARNA+DE;AI+AND+ML+ENTHUSIAST"
+alt="Typing SVG"
+/>
+
+<br>
+
+<img width="100%" 
+src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:00FFB7,100:0F2027"/>
+
+</div>
 
 <h3 align="center">
 🎓 Student | 💻 Aspiring AI Engineer | 🚀 Tech Enthusiast
