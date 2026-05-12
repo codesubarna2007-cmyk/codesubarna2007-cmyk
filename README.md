@@ -52,14 +52,15 @@ Currently exploring Python, DSA, Machine Learning, and modern technologies.
 ---
 
 ## 📈 GitHub Stats
+<h2 align="center">GitHub Insights</h2>
 
-<p align="center">
+<div align="center">
+  <a href="https://yourinsights.vercel.app">
+    <img src="https://yourinsights.vercel.app/api/insight?username=codesubarna2007-cmyk&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=false" alt="GitHub Insights" width="100%" />
+  </a>
+</div>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" />
-
-</p>
+<br/>
 
 ---
 
