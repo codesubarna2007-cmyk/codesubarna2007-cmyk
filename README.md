@@ -1,7 +1,10 @@
 <div align="center">
-  <a href="https://github.com/DevInferno">
-    <img src="https://github.com/Inferno-Dev-69/Inferno-Dev-69/blob/main/grid-snake.svg" alt="snake" />
-  </a>
+
+<img width="100%" 
+src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,50:1E293B,100:00C9A7&text=Subarna%20De&fontSize=50&fontAlignY=40&fontColor=E2FFEF&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20AI%20ML%20DS%20Explorer&descAlignY=62&descSize=18&descColor=B6FFF2"/>
+
+<br><br>
+
 </div>
 <div align="center">
 
