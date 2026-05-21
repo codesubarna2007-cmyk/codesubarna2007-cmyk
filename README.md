@@ -44,6 +44,17 @@ Currently exploring Python, DSA, Machine Learning, and modern technologies.
 
 ---
 
+</td>
+
+<td width="45%" valign="top">
+
+<div align="center">
+
+<img align="center" width="100%" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif"/>
+
+<br><br>
+
+
 ## 🛠 Tech Stack
 
 ### 💻 Languages
